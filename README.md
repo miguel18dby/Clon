@@ -1,2 +1,0 @@
-# Clon
-Compañero para hablar
